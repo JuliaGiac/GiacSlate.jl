@@ -1,0 +1,11 @@
+repository = "JuliaGiac/GiacSlate.jl"
+source_sha256 = "4c5e298cb974445119b5ed2a92e3a464e0198bac4c08e0dfdcf8156f8a11efde"
+julia_version = "1.12.7"
+git_sha = "a9f562868a307e28d8385eb692f342d15b947887"
+environment_kind = "external"
+run_id = "46568123467"
+build_timestamp = "2026-12-01T03:23:07Z"
+documenterslate_version = "0.1.0-DEV+f125914410811d3f8d2daed9a1830a50c56081c837bb5e60e265a7febc0807be"
+manifest_sha256 = "f2810a9c1f516c881f51e12fab61cc4585349cfe850622943394aa8a08efc065"
+ci_produced = true
+kaimonslate_version = "1.1.0"
